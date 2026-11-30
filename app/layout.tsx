@@ -1,1 +1,8 @@
-import type { Metadata } from 'next';\nimport './globals.css';\n\nexport const metadata: Metadata = { title: 'Barbearia Miguel', description: 'Agende seu próximo corte.' };\n\nexport default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {\n  return <html lang='pt-BR'><body>{children}</body></html>;\n}\n
+import type { Metadata } from 'next';
+import './globals.css';
+
+export const metadata: Metadata = { title: 'Barbearia Miguel', description: 'Agende seu próximo corte.' };
+
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+  return <html lang='pt-BR'><body>{children}</body></html>;
+}
