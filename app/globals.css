@@ -431,3 +431,16 @@ html,body{background:#080808;color:#f5f5f5}
  .hero-content h1{font-size:clamp(43px,11.5vw,54px);}
  .hero-desc{font-size:14px;}
 }
+
+
+/* Fix mobile hero excess blank area: size section to actual content */
+@media(max-width:800px){
+ .hero-v2{height:auto!important;min-height:0!important;max-height:none!important;padding:44px 24px 54px!important;align-items:center!important;}
+ .hero-content h1{margin:18px 0 18px!important;}
+ .hero-desc{margin:0 0 24px!important;}
+}
+@media(max-width:420px){
+ .hero-v2{padding:38px 20px 46px!important;}
+ .hero-content h1{font-size:clamp(42px,11vw,52px)!important;margin:16px 0!important;}
+ .hero-desc{font-size:14px!important;line-height:1.55!important;margin-bottom:22px!important;}
+}
