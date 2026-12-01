@@ -267,3 +267,8 @@ html,body{background:#080808;color:#f5f5f5}
 @media(max-width:800px){.hero-photo{background-image:linear-gradient(90deg,#090909 0%,rgba(9,9,9,.75) 20%,rgba(9,9,9,.25) 100%),linear-gradient(0deg,#090909 0%,transparent 45%),url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=2400&q=85')!important}.manifesto{background:#080808}.visual-break{padding-left:22px!important}.service-price{color:#fff!important}}
 /* Explicitly restore colour on photos, without touching the dark UI */
 .hero-photo,.manifesto-side-image img,.gallery-grid .gallery-tile img,.visual-break-image{filter:none!important;}
+
+/* Replace generic shop interior with user-selected Unsplash photo */
+.hero-photo{background-image:linear-gradient(90deg,#090909 0%,rgba(9,9,9,.85) 27%,rgba(9,9,9,.38) 65%,rgba(9,9,9,.16)),linear-gradient(0deg,#090909 0%,transparent 35%),url('https://images.unsplash.com/photo-1781455793310-8427c96454c7?auto=format&fit=crop&w=2400&q=85')!important;background-size:cover;background-position:center 42%;filter:none!important}
+@media(max-width:800px){.hero-photo{background-image:linear-gradient(90deg,#090909 0%,rgba(9,9,9,.75) 20%,rgba(9,9,9,.25) 100%),linear-gradient(0deg,#090909 0%,transparent 45%),url('https://images.unsplash.com/photo-1781455793310-8427c96454c7?auto=format&fit=crop&w=2400&q=85')!important;background-position:62% center}}
+.manifesto-side-image img{object-position:center;filter:none!important}
