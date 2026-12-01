@@ -221,3 +221,15 @@
 @media(max-width:420px){.service-price{font-size:15px!important}}
 /* Footer simplified after removing the redundant studio/location block */
 .footer-v2{row-gap:16px}
+
+/* Editorial identity section: replace redundant photo with a typography-led manifesto */
+.visual-break{height:auto;min-height:480px;position:relative;overflow:hidden;display:flex;align-items:center;background:#101010;border-block:1px solid #262626;padding:clamp(70px,10vw,150px) clamp(28px,12vw,180px)}
+.visual-break-image{display:none!important}
+.visual-break-text{position:relative;z-index:1;padding:0!important;max-width:900px}
+.visual-break-text .eyebrow{display:inline-flex;align-items:center;gap:14px;color:#9a9a9a}
+.visual-break-text .eyebrow:before{content:'';display:block;width:34px;height:1px;background:#eee}
+.visual-break-text p{font:clamp(58px,9vw,128px)/.94 Georgia,serif;letter-spacing:-.055em;margin:32px 0 24px;color:#f3f3f3}
+.visual-break-text p em{font-style:normal;color:#888}
+.manifesto-signature{font-size:10px;letter-spacing:.2em;color:#aaa}
+.visual-break-mark{position:absolute;right:clamp(25px,8vw,110px);bottom:clamp(20px,5vw,65px);font:clamp(120px,22vw,320px)/.8 Georgia,serif;letter-spacing:-.09em;color:#202020;user-select:none}
+@media(max-width:800px){.visual-break{min-height:380px;padding:75px 22px}.visual-break-text p{font-size:clamp(48px,12vw,80px);line-height:.98;margin:26px 0 22px}.manifesto-signature{font-size:9px;letter-spacing:.14em;line-height:1.8}.visual-break-mark{right:18px;bottom:12px;font-size:150px}}
