@@ -20,7 +20,7 @@ export async function GET(request: Request) {
   const endTime = new Intl.DateTimeFormat("en-GB", { timeZone: "America/Sao_Paulo", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).format(end);
   const ics = [
     "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Studio Yosh//Booking//PT-BR", "CALSCALE:GREGORIAN", "METHOD:PUBLISH", "BEGIN:VEVENT",
-    "UID:" + crypto.randomUUID() + "@studioyosh", "DTSTAMP:" + new Date().toISOString().replace(/[-:]/g, "").replace(/\\.\d{3}/, ""),
+    "UID:" + crypto.randomUUID() + "@studioyosh", "DTSTAMP:" + new Date().toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, ""),
     "DTSTART;TZID=America/Sao_Paulo:" + localStamp(date, time), "DTEND;TZID=America/Sao_Paulo:" + localStamp(endDate, endTime),
     "SUMMARY:" + escapeICS("Agendamento - Studio Yosh"), "DESCRIPTION:" + escapeICS(service + (name ? " | Cliente: " + name : "")),
     "LOCATION:" + escapeICS("Rua Ângelo Ribeiro, 765, Sala 02, Centro, Boituva, SP"), "END:VEVENT", "END:VCALENDAR"
