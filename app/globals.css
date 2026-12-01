@@ -30,3 +30,7 @@
 .booking-submit{background:#f5f5f5;color:#080808;border-left:3px solid #a94343;border-right:3px solid #496d91}.booking-submit:hover{filter:brightness(.92)}
 .slot-v2.active{border-color:#496d91;background:#496d91;color:white}.form-step input:focus,.form-step select:focus{border-color:#496d91}
 .booking-confirm-summary{border-left:2px solid #a94343}
+
+/* Compact developer credit, understated like the original footer */
+.developer-credit{width:auto;padding-top:0;border-top:0;color:#777;font-size:9px;letter-spacing:.12em;line-height:1.6;text-align:right;flex:1 1 100%;margin-top:12px}.developer-credit a{display:inline-flex;align-items:center;gap:5px;color:#999;margin-left:3px;font-size:9px;letter-spacing:.08em;transition:color .2s}.developer-credit a:hover{color:#eee}.developer-credit .arrow-mark{width:11px;height:11px;color:#777}
+@media(max-width:800px){.developer-credit{width:100%;padding-top:0;margin-top:10px;line-height:1.8;text-align:left}.developer-credit a{margin-left:0;display:inline-flex;font-size:9px}}
