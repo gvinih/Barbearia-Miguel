@@ -14,7 +14,8 @@ export default function Admin(){
  async function change(id:string,status:string){setBusy(true);const{error}=await db.from('appointments').update({status,updated_at:new Date().toISOString()}).eq('id',id);setBusy(false);if(error)setMsg('Não foi possível atualizar este agendamento.');else load()}
  async function logout(){await db.auth.signOut();setUser(null);setRows([])}
  const fmt=(s:string)=>new Date(s).toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit',timeZone:'America/Sao_Paulo'});
- const normalizeStatus=(s:string)=>s==='booked'?'confirmed':s;\n const filtered=rows.filter(a=>filter==='all'||normalizeStatus(a.status)===filter);
+ const normalizeStatus=(s:string)=>s==='booked'?'confirmed':s;
+ const filtered=rows.filter(a=>filter==='all'||normalizeStatus(a.status)===filter);
  const pending=rows.filter(a=>normalizeStatus(a.status)==='confirmed').length,completed=rows.filter(a=>a.status==='completed').length,cancelled=rows.filter(a=>a.status==='cancelled').length;
  function shiftDate(n:number){const d=new Date(day+'T12:00:00');d.setDate(d.getDate()+n);setDay(d.toLocaleDateString('en-CA'))}
  if(!user)return <main className="admin-page"><a className="logo" href="/"> <span className="admin-brand">YOSH</span><span>.</span></a><section className="admin-login"><p className="eyebrow">Área restrita · Equipe</p><h1>Gestão do studio.</h1><p className="admin-intro">Acesse sua conta para acompanhar os atendimentos e organizar a agenda.</p><form className="admin-login-form" onSubmit={login}><label>Email<input type="email" required value={email} onChange={e=>setEmail(e.target.value)} autoComplete="email"/></label><label>Senha<input type="password" required value={password} onChange={e=>setPassword(e.target.value)} autoComplete="current-password"/></label><button className="admin-primary" disabled={busy}>{busy?'Entrando...':'Entrar no painel'}</button>{msg&&<p className="admin-alert">{msg}</p>}</form></section></main>;
