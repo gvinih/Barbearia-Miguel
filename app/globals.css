@@ -125,3 +125,39 @@
 .appointment-list{gap:12px}.appointment-card{grid-template-columns:130px minmax(0,1fr) auto;background:#111;border-color:#292929;padding:20px 24px}.appointment-time{font-size:25px}.appointment-time span{font-family:Arial,sans-serif;font-size:12px;color:#777;margin-top:6px}.appointment-info h3{font-size:20px;font-weight:600}.appointment-info p{margin:8px 0;color:#aaa}.appointment-status{display:inline-block;margin-top:5px;padding:5px 8px;border:1px solid #333;color:#bbb!important;font-size:10px;letter-spacing:.12em}.status-confirmed{border-color:#496d91;color:#9db9d5!important}.status-completed{border-color:#476c51;color:#a8c9ae!important}.status-cancelled{border-color:#854646;color:#c99a9a!important}.admin-whatsapp{display:block;color:#8cae98;font-size:12px;margin:8px 0;text-decoration:underline;text-underline-offset:3px}.appointment-actions{display:flex;gap:8px}.admin-action{padding:10px 13px}.admin-action.complete{border-color:#44674e;color:#b7d5bd}.admin-action.cancel{border-color:#6d4141;color:#d6a6a6}.admin-action.restore{border-color:#496d91;color:#a9c3df}.admin-empty{padding:50px 24px;text-align:center;border:1px dashed #333;color:#888}.admin-empty strong{color:#eee;font-weight:500}.admin-empty p{margin:8px 0}.admin-login{margin:clamp(50px,12vh,130px) auto;max-width:480px;border:1px solid #282828;background:#111;padding:clamp(22px,4vw,40px)}.admin-intro{color:#888;line-height:1.7}.admin-login-form{display:flex;flex-direction:column;gap:18px;margin-top:28px}.admin-login-form label{display:flex;flex-direction:column;gap:8px;color:#aaa;font-size:12px}.admin-login-form input{background:#090909;border:1px solid #333;color:#fff;padding:14px}.admin-primary{background:#eee;color:#080808;border:0;font-weight:600;padding:15px}.admin-alert{color:#d3a1a1;border:1px solid #643b3b;padding:12px;font-size:13px;line-height:1.6}.admin-login .admin-alert{margin:0}
 @media(max-width:800px){.admin-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.admin-title-row{align-items:flex-start}.admin-content{padding-top:35px}.appointment-card{grid-template-columns:1fr;gap:12px}.appointment-actions{margin-top:6px}.admin-date-nav{gap:7px}.admin-date-nav label{width:100%;margin:4px 0}.admin-date-nav input{flex:1}.admin-header-actions{gap:10px}.admin-user{max-width:140px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}}
 @media(max-width:420px){.admin-stats>div{padding:14px}.admin-stats strong{font-size:28px}.admin-date-nav .admin-ghost{padding:10px}.admin-filters{gap:6px}.admin-filter{padding:8px 10px}}
+
+/* Admin refinement: operational console */
+.admin-page{background:radial-gradient(ellipse at 12% 0%,#171717 0%,#080808 45%);padding:clamp(16px,4vw,54px)}
+.admin-header{max-width:1220px;border-bottom:1px solid #282828;padding:12px 0 22px}
+.admin-content{max-width:1220px;padding:clamp(30px,5vw,70px) 0}
+.admin-title-row{align-items:center;margin-bottom:26px}
+.admin-title-row h1{margin:10px 0 0;font-size:clamp(36px,5.2vw,66px)}
+.admin-stats{gap:14px;margin:0 0 34px}
+.admin-stats>div{position:relative;overflow:hidden;border:1px solid #292929;border-radius:4px;background:linear-gradient(145deg,#151515,#101010);padding:22px;gap:14px}
+.admin-stats>div:after{content:'';position:absolute;left:0;bottom:0;width:32%;height:2px;background:#496d91;opacity:.65}
+.admin-stats>div:nth-child(3):after{background:#527c5b}.admin-stats>div:nth-child(4):after{background:#854747}
+.admin-stats strong{font-size:38px;line-height:1;font-weight:500;letter-spacing:-.04em}
+.admin-toolbar{padding:22px 0;border:0;border-top:1px solid #292929;border-bottom:1px solid #292929;margin-bottom:20px;gap:20px}
+.admin-date-nav{background:#111;border:1px solid #292929;padding:10px;gap:8px}
+.admin-date-nav input{border:1px solid #333;background:#080808;padding:11px 12px;border-radius:2px;color-scheme:dark}
+.admin-date-nav .admin-ghost{background:#161616;border-color:#303030}
+.admin-filters{align-items:center}
+.admin-filter{border-radius:2px;transition:all .18s}
+.admin-filter.active{background:#e8e8e8;color:#080808;font-weight:600}
+.appointment-list{gap:10px}
+.appointment-card{border-radius:3px;position:relative;grid-template-columns:140px minmax(0,1fr) auto;gap:24px;padding:24px;background:linear-gradient(110deg,#131313,#101010);border:1px solid #292929;transition:border-color .2s,transform .2s}
+.appointment-card:hover{border-color:#454545;transform:translateY(-1px)}
+.appointment-time{font-weight:500;letter-spacing:-.03em}
+.appointment-info h3{font-size:22px;letter-spacing:-.025em}
+.appointment-info p{font-size:13px}
+.appointment-actions{justify-content:flex-end}
+.admin-action{border-radius:2px;font-weight:500;transition:background .2s}
+.admin-action.complete:hover{background:#1a3021}.admin-action.cancel:hover{background:#321b1b}.admin-action.restore:hover{background:#17283a}
+.admin-whatsapp{text-decoration:none}.admin-whatsapp:hover{color:#c6e2ce;text-decoration:underline}
+.admin-empty{border:1px solid #292929;background:#101010;border-radius:3px;padding:65px 20px}
+.admin-empty strong{font-size:18px}.admin-empty p{font-size:13px;color:#777}
+.admin-login{background:#111;border:1px solid #292929;border-radius:3px;box-shadow:0 30px 100px #0005}
+.admin-login-form input{border-radius:2px}.admin-primary{cursor:pointer;transition:opacity .2s}.admin-primary:hover{opacity:.85}
+.admin-alert{background:#211515;border-color:#573737}
+@media(max-width:800px){.admin-content{padding:32px 0}.admin-date-nav{width:100%}.appointment-card{grid-template-columns:1fr;gap:14px}.appointment-actions{justify-content:flex-start}.admin-title-row{margin-bottom:22px}}
+@media(max-width:500px){.admin-stats strong{font-size:34px}.admin-stats>div{padding:17px}.admin-title-row{flex-direction:column;align-items:flex-start}.refresh{align-self:stretch}.admin-date-nav{padding:8px}.admin-date-nav label{font-size:11px}.admin-header{gap:15px}}
