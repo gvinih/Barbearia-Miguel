@@ -454,5 +454,5 @@ html,body{background:#080808;color:#f5f5f5}
 }
 
 
-/* Restore the map's original Google Maps colours */
-.map-frame iframe{filter:none!important;}
+/* Dark, but retain the map's hues and visual detail */
+.map-frame iframe{filter:invert(.88) hue-rotate(180deg) saturate(1.65) brightness(.82) contrast(.92)!important;}
