@@ -39,3 +39,5 @@
 
 /* Uniform, centered appointment slots */
 .slot-grid-v2{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;max-width:420px;width:100%;}.slot-v2{width:100%;min-width:0;text-align:center;padding:13px 8px;}@media(max-width:420px){.slot-grid-v2{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.slot-v2{padding:12px 5px;}}
+
+.calendar-google-button{display:block;text-align:center;text-decoration:none}.calendar-ics-button{background:transparent;color:#aaa;border:0;text-align:left;padding:8px 0;text-decoration:underline;text-underline-offset:4px;cursor:pointer;font-size:11px;letter-spacing:.09em}.calendar-ics-button:hover{color:#fff}
