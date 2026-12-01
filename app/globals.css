@@ -101,3 +101,13 @@
 .gallery-heading h2{font-size:clamp(30px,4.4vw,48px);font-weight:600;letter-spacing:-.035em;text-transform:none}
 .hero-content h1 em,.manifesto h2 em,.booking-heading h2 em,.location-copy h2 em,.visual-break-text p em{font-style:italic;text-decoration:none;color:#d0d0d0}
 @media(max-width:800px){.hero-content h1{font-size:clamp(52px,12vw,80px)}.manifesto-copy h2,.section-head h2,.booking-heading h2,.location-copy h2{font-size:clamp(40px,9vw,58px)}}
+
+/* Clean gallery final override */
+.photo-gallery{position:relative;isolation:isolate;overflow:hidden}
+.gallery-grid{display:grid!important;grid-template-columns:minmax(0,1.35fr) minmax(0,.85fr)!important;gap:18px!important;align-items:stretch!important}
+.gallery-tile,.gallery-tile-feature{position:relative;display:block;min-width:0;width:100%;height:clamp(280px,36vw,450px)!important;overflow:hidden!important;grid-column:auto!important;background:#161616!important}
+.gallery-tile img{display:block!important;position:relative!important;width:100%!important;height:100%!important;object-fit:cover!important;opacity:1!important;filter:grayscale(1) contrast(1.05)!important;transform:none!important}
+.gallery-instagram{position:relative!important;display:inline-flex!important;float:none!important;clear:both!important;width:auto!important;max-width:100%!important;margin:24px 0 0!important;padding:12px 0!important;align-items:center!important;gap:12px!important;line-height:1.5!important;border:0!important;color:#ccc!important;text-decoration:none!important;white-space:normal!important;z-index:1!important}
+.gallery-instagram:before{content:none!important;display:none!important}.gallery-instagram .arrow-mark{display:block!important;position:static!important;width:18px!important;height:18px!important;flex:none!important}
+.gallery-caption{display:block!important;position:static!important;margin:18px 0 0!important;clear:both!important;line-height:1.6!important}
+@media(max-width:760px){.gallery-grid{grid-template-columns:1fr!important;gap:14px!important}.gallery-tile,.gallery-tile-feature{height:320px!important}.gallery-instagram{margin-top:20px!important}}
