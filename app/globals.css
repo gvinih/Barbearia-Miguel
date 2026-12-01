@@ -323,3 +323,71 @@ html,body{background:#080808;color:#f5f5f5}
 .footer-v2{flex-wrap:wrap;justify-content:space-between}.footer-v2 .developer-credit{width:100%;font-size:9px;line-height:1.8;letter-spacing:.1em}.footer-v2 .developer-credit a{display:inline-block;line-height:1.8}
 }
 @media(max-width:420px){.hero-v2{padding-inline:18px}.hero-content h1{font-size:clamp(44px,12.5vw,58px)}.hero-desc{max-width:30ch}.hero-bottom{left:18px;right:18px}.service-row{grid-template-columns:14px minmax(0,1fr) auto 26px;gap:6px}.service-main h3{font-size:19px}.service-main p{font-size:11px}.service-price{font-size:14px!important}.gallery-grid{grid-template-columns:1fr}.gallery-tile-feature,.gallery-tile:not(.gallery-tile-feature){grid-column:auto;height:280px}.booking-v2{padding-inline:18px}.form-step{grid-template-columns:26px minmax(0,1fr);gap:10px}.slot-grid-v2{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* Admin: visual product treatment, operations dashboard */
+.admin-page{background:radial-gradient(ellipse at 5% 0%,#242018 0%,#111 36%,#080808 76%);padding:clamp(16px,3.5vw,42px)}
+.admin-header{max-width:1280px;border:0;padding:14px 18px;margin-bottom:22px;background:rgba(18,18,18,.78);border:1px solid #302b25;box-shadow:0 16px 50px #0003}
+.admin-brand{font-family:Georgia,serif;font-size:26px;letter-spacing:.07em}
+.admin-content{max-width:1280px;padding:28px clamp(0px,1vw,14px)}
+.admin-title-row{padding:clamp(18px,3vw,34px);margin-bottom:24px;background:linear-gradient(120deg,#201b16,#111);border:1px solid #373027;position:relative;overflow:hidden}
+.admin-title-row:after{content:'Y';position:absolute;right:20px;top:-35px;font-family:Georgia,serif;font-size:clamp(100px,18vw,210px);color:#ffffff05;pointer-events:none}
+.admin-title-row .eyebrow{color:#b9a58e;letter-spacing:.18em}
+.admin-title-row h1{position:relative;z-index:1}
+.admin-tabs{gap:10px;border:0;margin-bottom:30px;padding:0;flex-wrap:wrap}
+.admin-tab{background:#171513;border:1px solid #3b342b;color:#b9aa98;padding:13px 20px;transition:all .2s}
+.admin-tab:hover{border-color:#927558;color:#eee}
+.admin-tab.active{background:#c5a27e;color:#1a130d;border-color:#c5a27e;font-weight:700}
+.admin-stats>div{background:linear-gradient(145deg,#1a1714,#101010);border-color:#3a332b;border-radius:6px;box-shadow:0 10px 24px #0002}
+.admin-stats>div:after{background:#b88c64!important;opacity:.8}
+.admin-stats span{color:#a89a88}
+.admin-stats strong{font-family:Georgia,serif;font-size:clamp(28px,3.4vw,40px)}
+.admin-quick-link,.admin-next-card{border-color:#383128;background:linear-gradient(145deg,#1b1815,#101010);border-radius:5px}
+.admin-quick-link span{color:#e7d5c1}
+.admin-quick-link small{color:#a19383}
+.admin-next-card{box-shadow:inset 3px 0 #a77e59}
+.admin-toolbar{border-color:#393128}
+.admin-primary{background:#c5a27e;border-color:#c5a27e;color:#1b140e;font-weight:700}
+.admin-primary:hover{background:#d4b18d;opacity:1}
+.admin-ghost,.admin-action{border-color:#3c352c;background:#171513;color:#e2d2bf}
+.admin-ghost:hover,.admin-action:hover{border-color:#94785c;background:#211c17}
+.appointment-card,.admin-client-card,.admin-finance-row,.admin-service-card{background:linear-gradient(120deg,#171513,#101010);border-color:#3b332b;border-radius:5px}
+.appointment-card:hover{border-color:#8a7054}
+.appointment-time{color:#c5a27e}
+.appointment-info h3,.admin-client-card h3{color:#eee5da}
+.admin-action.complete{border-color:#58745d;color:#b5cfbb}
+.admin-action.cancel{border-color:#80544b;color:#d8a99e}
+.admin-action.restore{border-color:#5b6d81;color:#b8c9da}
+.admin-search,.admin-modal input,.admin-modal select,.admin-modal textarea,.admin-finance-form input,.admin-finance-form select,.admin-finance-form textarea{background:#0d0c0b;border-color:#514438;color:#f2e7da}
+.admin-modal{background:#191613;border-color:#514438;border-radius:8px}
+.admin-modal h2{font-family:Georgia,serif;font-weight:500}
+.admin-finance-summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:12px 0 30px}
+.admin-finance-summary>div{display:flex;flex-direction:column;gap:10px;padding:22px;border:1px solid #3b332b;background:linear-gradient(140deg,#1a1714,#101010);border-radius:5px}
+.admin-finance-summary span{color:#a89a88;text-transform:uppercase;font-size:10px;letter-spacing:.15em}
+.admin-finance-summary strong{font-family:Georgia,serif;font-size:clamp(23px,3vw,36px);font-weight:500}
+.admin-finance-summary .negative,.negative{color:#d09a8b}
+.admin-finance-section h2{margin-top:34px;font-family:Georgia,serif;font-size:26px}
+.admin-finance-form{border-color:#3b332b;background:#171513;border-radius:5px}
+.admin-service-management{margin-top:10px}
+.admin-service-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.admin-service-card{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px}
+.admin-service-card h3{font-size:20px;margin:12px 0 8px}
+.admin-service-card p{color:#b6a797;margin:0}
+.service-active,.service-inactive{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#b7c9ae;border:1px solid #53664a;padding:6px 9px}
+.service-inactive{color:#c4a49a;border-color:#6b4942}
+.admin-checkbox-label{display:flex!important;flex-direction:row!important;align-items:center;gap:12px}
+.admin-checkbox-label input{width:auto!important;accent-color:#c5a27e}
+.admin-alert{background:#241915;border-color:#71463c}
+.admin-empty{border-color:#4a3b30;background:#161310;color:#b8a998}
+@media(max-width:800px){
+.admin-page{padding:12px}
+.admin-header{padding:12px}
+.admin-content{padding:18px 0}
+.admin-title-row{padding:20px;flex-direction:column;align-items:flex-start}
+.admin-tabs{flex-wrap:nowrap;overflow-x:auto}
+.admin-tab{padding:11px 15px}
+.admin-finance-summary{grid-template-columns:1fr}
+.admin-service-list{grid-template-columns:1fr}
+.admin-service-card{padding:18px}
+.admin-client-card{gap:14px}
+}
+@media(max-width:480px){.admin-header-actions .admin-user{display:none}.admin-stats>div{padding:15px}.admin-finance-summary>div{padding:18px}}
