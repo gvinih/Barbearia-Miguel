@@ -24,6 +24,6 @@ export async function GET(request: Request) {
     "DTSTART;TZID=America/Sao_Paulo:" + localStamp(date, time), "DTEND;TZID=America/Sao_Paulo:" + localStamp(endDate, endTime),
     "SUMMARY:" + escapeICS("Agendamento - Studio Yosh"), "DESCRIPTION:" + escapeICS(service + (name ? " | Cliente: " + name : "")),
     "LOCATION:" + escapeICS("Rua Ângelo Ribeiro, 765, Sala 02, Centro, Boituva, SP"), "END:VEVENT", "END:VCALENDAR"
-  ].join("\\r\\n");
+  ].join(String.fromCharCode(13, 10));
   return new Response(ics, { headers: { "Content-Type": "text/calendar; charset=utf-8", "Content-Disposition": 'inline; filename="studio-yosh-agendamento.ics"', "Cache-Control": "no-store" } });
 }
